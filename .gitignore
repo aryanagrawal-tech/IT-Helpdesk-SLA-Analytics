@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Database backups
+*.sql.gz
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
