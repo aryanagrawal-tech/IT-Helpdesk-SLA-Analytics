@@ -1,0 +1,21 @@
+agent_id,agent_name,support_team,region,hire_date
+A001,Agent 01,Application Support,West,2022-02-21
+A002,Agent 02,Application Support,South,2023-05-17
+A003,Agent 03,L1 Support,North,2022-07-29
+A004,Agent 04,Application Support,West,2025-04-24
+A005,Agent 05,L2 Support,West,2022-03-03
+A006,Agent 06,L1 Support,North,2023-04-22
+A007,Agent 07,Network Support,West,2025-02-23
+A008,Agent 08,L1 Support,East,2023-03-28
+A009,Agent 09,L2 Support,South,2022-01-14
+A010,Agent 10,L1 Support,East,2023-11-28
+A011,Agent 11,L2 Support,North,2023-03-17
+A012,Agent 12,L2 Support,West,2022-07-09
+A013,Agent 13,L2 Support,West,2024-01-06
+A014,Agent 14,L2 Support,South,2022-03-30
+A015,Agent 15,Application Support,East,2025-01-03
+A016,Agent 16,L1 Support,East,2022-06-11
+A017,Agent 17,Network Support,South,2025-07-11
+A018,Agent 18,Network Support,South,2025-03-28
+A019,Agent 19,L1 Support,West,2022-04-04
+A020,Agent 20,Application Support,North,2023-08-16
